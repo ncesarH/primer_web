@@ -1,0 +1,165 @@
+
+.bienvenida {
+    width: 100%;
+    height: 616px;
+    margin: 0;
+    background-image: url(./puntos_grises.png);
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    
+
+}
+
+.contenedor_logo_menu_bienvenida {
+
+    width: 100%;
+    height: 86px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+@media(min-width: 1440px) {
+
+    .contenedor_logo_menu_bienvenida {
+        height: 181px;
+        
+    }
+}
+
+.logo_bienvenida {
+    width: 54px;
+    height: 50px;
+    margin-left: 17px;
+}
+
+@media(min-width: 1440px) {
+
+    .logo_bienvenida {
+        width: 95px;
+        height: 109px;
+        margin-left: 80px;
+    }
+
+}
+
+
+
+.menu_bienvenida {
+    width: 36px;
+    height: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-right: 20px;
+
+}
+
+@media(min-width: 1440px) {
+
+    .menu_bienvenida {
+        width: 428px;
+        height: 28px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-right: 103px;
+    }
+
+}
+
+
+.barra_menu_bienvenida {
+    width: 100%;
+    height: 6px;
+    background-color: black;
+
+}
+
+@media(min-width: 1440px) {
+    .barra_menu_bienvenida {
+        display: none;
+
+    }
+}
+
+.link_menu_bienvenida {
+    display: none;
+}
+
+@media(min-width: 1440px) {
+    .link_menu_bienvenida {
+        display: inline;
+        font-size: 24px;
+        text-decoration: none;
+        color: black;
+        font-family: "Roboto";
+        font-weight: 700;
+        letter-spacing: 0%;
+        line-height: 100%;
+    }
+}
+
+
+.foto_bienvenida {
+    width: 318px;
+    height: 300px;
+}
+
+@media(min-width: 1440px) {
+    .foto_bienvenida {
+        width: 435px;
+        height: 395px;
+    }
+
+}
+
+.titulo_bienvenida {
+    width: 291px;
+    height: 96px;
+    font-size: 48px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 48px;
+    text-align: center;
+}
+
+@media(min-width: 1440px) {
+
+    .titulo_bienvenida {
+
+        width: 313px;
+        height: 96px;
+        margin-bottom: 260px;
+
+    }
+
+}
+
+.contenedor_titulo_imagen_bienvenida {
+
+    width: 318px;
+    height: 454px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 70px auto 0;
+    align-items: center;
+    
+}
+
+@media(min-width: 1440px) {
+
+    .contenedor_titulo_imagen_bienvenida {
+        width: 1276px;
+        height: 395px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin: 40px auto 0;
+
+    }
+
+}

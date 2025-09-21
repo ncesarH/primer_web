@@ -1,0 +1,128 @@
+    .presentacion {
+        margin: 0;
+        width: 100%;
+        height: 538px;
+        background-color: black;
+
+    }
+
+    .contenedor_presentacion_pequeña {
+        width: 312px;
+        height: 415px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin: 0 auto;
+        margin-top: 55px;
+        align-items: center;
+    }
+
+    @media(min-width: 1440px) {
+        .contenedor_presentacion_pequeña {
+          display: none;
+        }
+    }
+
+
+    .titulo_presentacion {
+
+        color: white;
+        width: 271px;
+        height: 44px;
+        margin: 0px 0 0 0;
+        text-align: center;
+        font-family: "Open Sans";
+        font-weight: 700;
+        letter-spacing: -2px;
+        line-height: 100%;
+        font-size: 32px;
+    }
+    @media(min-width: 1440px) {
+        .titulo_presentacion {
+            text-align: start;
+            margin: 0;
+        }
+
+    }
+
+
+    .parrafo_presentacion {
+
+        color: white;
+        width: 312px;
+        height: 193px;
+        margin: 41px 0 0 0;
+        text-align: justify;
+        font-family: "Roboto";
+        font-weight: 400;
+        letter-spacing: 0%;
+        line-height: 100%;
+        font-size: 16px;
+    }
+
+   
+
+    @media(min-width: 1440px) {
+        .parrafo_presentacion {
+            width: 532px;
+            height: 165px;
+            text-align:justify; 
+            font-size: 24px;
+          margin: 0;
+           
+            
+            
+        }
+
+    }
+
+    .imagen_presentacion {
+        width: 80px;
+        height: 80px;
+        margin: 57px 0 0 0;
+    }
+
+    @media(min-width: 1440px) {
+        .imagen_presentacion {
+
+            width: 211px;
+            height: 211px;
+            margin: 0px;
+            
+
+        }
+
+    }
+
+
+    .contenedor_presentacion_grande{
+        display:none;
+    }
+
+    @media(min-width: 1440px) {
+        .contenedor_presentacion_grande{
+        display:flex;
+        width: 833px;
+        height: 237px;
+        margin: 132px auto 0;
+        justify-content: space-between;
+        align-items: center;
+        
+       
+        
+    }
+    }   
+
+    .contenedor_titulo_parrafo_presentacion{
+        width: 532px;
+        height: 237px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+       
+        
+       
+
+    }
+
+   

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style_bienvenida.css" />
+    <link rel="stylesheet" href="style_presentacion.css" />
+    <link rel="stylesheet" href="style_general.css" />
+    <link rel="stylesheet" href="style_servicios.css" />
+    <link rel="stylesheet" href="style_formulario.css" />
+    <link rel="stylesheet" href="style_social.css" />
+  </head>
+
+  <body>
+    <main>
+      <!----------------------------------------------------------------BIENVENIDA----------------------------------------------------------->
+      <header class="bienvenida">
+        <div class="contenedor_logo_menu_bienvenida">
+          <img class="logo_bienvenida" src="./logo.png" alt="" />
+          <div class="menu_bienvenida">
+            <div class="barra_menu_bienvenida"></div>
+            <div class="barra_menu_bienvenida"></div>
+            <div class="barra_menu_bienvenida"></div>
+            <a class="link_menu_bienvenida" href="http://">quien soy</a>
+            <a class="link_menu_bienvenida" href="http://">servicios</a>
+            <a class="link_menu_bienvenida" href="http://">escribeme</a>
+          </div>
+        </div>
+
+        <div class="contenedor_titulo_imagen_bienvenida">
+          <h1 class="titulo_bienvenida">Bienvenidxs a mi site</h1>
+          <img class="foto_bienvenida" src="./imagen_bienvenida.png" alt="" />
+        </div>
+      </header>
+
+      <!----------------------------------------------------------------PRESENTACION----------------------------------------------------------->
+
+      <section class="presentacion">
+        <div class="contenedor_presentacion_pequeña">
+          <h2 class="titulo_presentacion">Soy NCesar</h2>
+          <p class="parrafo_presentacion">
+            Algo interesante sobre mi Lorem ipsum dolor sit amet, consectetur
+            adipiscing elit. Nulla dui quam, sollicitudin at enim id, sodales
+            vehicula velit. Aenean lobortis posuere tristique. Phasellus
+            placerat arcu elementum nisi ultrices cursus. Etiam sit amet aliquet
+            lacus. Integer ut iaculis augue, sit amet tincidunt ex. In eleifend
+            justo et sodales semper. Mauris nec tortor lectus. Curabitur nec
+            ultricies dolor.
+          </p>
+          <img
+            src="./imagen_presentacion.png"
+            alt=""
+            class="imagen_presentacion"
+          />
+        </div>
+
+        <div class="contenedor_presentacion_grande">
+          <img
+            src="./imagen_presentacion.png"
+            alt=""
+            class="imagen_presentacion"
+          />
+          <div class="contenedor_titulo_parrafo_presentacion">
+            <h2 class="titulo_presentacion">Soy NCesar</h2>
+            <p class="parrafo_presentacion">
+              Algo interesante sobre mi Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit. Nulla dui quam, sollicitudin at enim id, sodales
+              vehicula velit. Aenean lobortis posuere tristique. Phasellus
+              placerat arcu elementum nisi ultrices cursus. Etiam sit amet
+              aliquet lacus.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!----------------------------------------------------------------SERVICIOS----------------------------------------------------------->
+
+      <section class="servicios">
+        <h2 class="titulo_servicios">Mis servicios</h2>
+
+        <div class="contenedor_servicios">
+          <div class="servicio">
+            <img src="./imagen_servicios.png" alt="" class="imagen_servicios" />
+            <h3 class="subtitulo_servicios">Backend</h3>
+            <p class="parrafo_servicios">
+              Parte invisible pero fundamental de una aplicación o sitio web,
+              situada en el servidor, que se encarga de la lógica intern y el
+              procesamiento de datos.
+            </p>
+          </div>
+          <div class="servicio">
+            <img src="./imagen_servicios.png" alt="" class="imagen_servicios" />
+            <h3 class="subtitulo_servicios">Frontend</h3>
+            <p class="parrafo_servicios">
+              Parte de un sitio web o aplicación que los usuarios ven e
+              interactúan directamente en el navegador. Se enfoca en crear
+              interfaces atractivas y funcionales.
+            </p>
+          </div>
+          <div class="servicio">
+            <img src="./imagen_servicios.png" alt="" class="imagen_servicios" />
+            <h3 class="subtitulo_servicios">Apps</h3>
+            <p class="parrafo_servicios">
+              Programa de software diseñado para funcionar en dispositivos
+              móviles (como teléfonos y tabletas) o en computadoras
+            </p>
+          </div>
+        </div>
+      </section>
+      <!----------------------------------------------------------------FORMULARIO----------------------------------------------------------->
+
+      <section class="formulario">
+        <div class="contenedor_titulo_inputs_formulario">
+          <div class="contenedor_titulo_formulario">
+            <h2 class="titulo_formulario">Escribime</h2>
+          </div>
+
+          <div class="contenedor_inputs_formulario">
+            <div class="contenedor_input_text">
+              <label for="nombre" class="nombre_label_formulario">NOMBRE</label>
+              <input id="nombre" type="text" class="input_formulario" />
+            </div>
+
+            <div class="contenedor_input_email">
+              <label for="email" class="email_label_formulario">EMAIL</label>
+              <input id="email" type="email" class="input_formulario" />
+            </div>
+
+            <div class="contenedor_input_mensaje">
+              <label for="mensaje" class="mensaje_label_formulario"
+                >Mensaje</label
+              >
+              <textarea
+                name=""
+                id="mensaje"
+                class="mensaje_input_formulario"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="contenedor_boton_formulario">
+          <button class="boton_formulario">Enviar</button>
+        </div>
+      </section>
+
+      <!----------------------------------------------------------------REDES-SOCIALES----------------------------------------------------------->
+
+      <footer class="social">
+        <div class="contenedor_social">
+          <div class="contenedor_logo_social">
+            <img src="./logo.png" alt="" class="imagen_logo_social" />
+            <p class="derechos_reservados_social">© 2021 NCesar</p>
+          </div>
+
+          <div class="contenedor_redes_social">
+            <div class="contenedor_instagram_social">
+              <img
+                src="./logo_instagram.png"
+                alt=""
+                class="logo_instagram_social"
+              />
+              <a href="" class="link_instagram_social">Instagram</a>
+            </div>
+
+            <div class="contenedor_linkedin_social">
+              <img
+                src="./logo_linkedin.png"
+                alt=""
+                class="logo_linkedin_social"
+              />
+              <a href="" class="link_linkedin_social">Linkedin</a>
+            </div>
+
+            <div class="contenedor_github_social">
+              <img src="./logo_github.png" alt="" class="logo_github_social" />
+              <a href="" class="link_github_social">Github</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

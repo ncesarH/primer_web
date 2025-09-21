@@ -1,0 +1,95 @@
+.servicios {
+    width: 100%;
+    height: 1375px;
+}
+
+@media(min-width: 1440px) {
+    .servicios {
+
+        height: 604px;
+    }
+}
+
+
+.titulo_servicios {
+    width: 271px;
+    height: 55.81px;
+    font-size: 32px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 100%;
+    text-align: center;
+    margin: 69.76px auto;
+}
+
+@media(min-width: 1440px) {
+    .titulo_servicios {
+        width: 403px;
+        height: 56px;
+        font-size: 48px;
+        letter-spacing: -1px;
+        line-height: 48px;
+        margin: 59px auto;
+    }
+
+}
+
+.contenedor_servicios {
+
+    width: 271px;
+    height: 1138px;
+    margin: 43.43px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@media(min-width: 1440px) {
+    .contenedor_servicios {
+        width: 1279px;
+        height: 310px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+
+    }
+}
+
+
+.servicio {
+    width: 271px;
+    height: 310px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imagen_servicios {
+    width: 138px;
+    height: 138px;
+}
+
+.subtitulo_servicios {
+    width: 271px;
+    height: 28px;
+    font-size: 24px;
+    font-family: "Roboto";
+    font-weight: 700;
+    letter-spacing: 0%;
+    line-height: 100%;
+    text-align: center;
+}
+
+.parrafo_servicios {
+    width: 262px;
+    height: 115px;
+    font-size: 16px;
+    font-family: "Roboto";
+    font-weight: 400;
+    letter-spacing: 0%;
+    line-height: 100%;
+    text-align: center;
+}

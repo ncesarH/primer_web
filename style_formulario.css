@@ -1,0 +1,175 @@
+.formulario {
+  width: 100%;
+  height: 660px;
+  background-color: black;
+}
+
+@media (min-width: 1440px) {
+  .formulario {
+    width: 100%;
+    height: 660px;
+  }
+}
+
+.titulo_formulario {
+  color: white;
+  width: 271px;
+  height: 55.81px;
+  margin: 64.76px auto 0;
+  font-size: 32px;
+  font-family: "Open Sans";
+  font-weight: 700;
+  letter-spacing: -2px;
+  line-height: 100%;
+  text-align: center;
+}
+
+@media (min-width: 1440px) {
+  .titulo_formulario {
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -1px;
+    margin: 0px;
+    text-align: left;
+  }
+}
+
+.contenedor_inputs_formulario {
+  width: 335px;
+  height: 323px;
+  margin: 36.43px auto 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: right;
+}
+
+@media (min-width: 1440px) {
+  .contenedor_inputs_formulario {
+    width: 376px;
+    margin: 0px;
+  }
+}
+
+.nombre_label_formulario {
+  width: 54px;
+  height: 15px;
+  font-size: 13px;
+  font-family: "Roboto";
+  font-weight: 400;
+  letter-spacing: 0%;
+  line-height: 100%;
+  text-align: start;
+  color: white;
+}
+
+.email_label_formulario {
+  width: 38px;
+  height: 15px;
+  font-size: 13px;
+  font-family: "Roboto";
+  font-weight: 400;
+  letter-spacing: 0%;
+  line-height: 100%;
+  text-align: start;
+  color: white;
+}
+
+.mensaje_label_formulario {
+  width: 50px;
+  height: 15px;
+  font-size: 13px;
+  font-family: "Roboto";
+  font-weight: 400;
+  letter-spacing: 0%;
+  line-height: 100%;
+  text-align: start;
+  color: white;
+}
+
+.input_formulario {
+  height: 45px;
+  border: 3px solid #2c2c2c;
+  border-radius: 4px;
+}
+
+.mensaje_input_formulario {
+  height: 113px;
+  border: 3px solid #2c2c2c;
+  border-radius: 4px;
+}
+
+.contenedor_input_text,
+.contenedor_input_email {
+  width: 335px;
+  height: 69px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 1440px) {
+  .contenedor_input_text,
+  .contenedor_input_email {
+    width: 376px;
+  }
+}
+.contenedor_input_mensaje {
+  width: 335px;
+  height: 137px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (min-width: 1440px) {
+  .contenedor_input_mensaje {
+    width: 376px;
+  }
+}
+
+.boton_formulario {
+  width: 335px;
+  height: 45px;
+  background-color: #ffd953;
+  font-size: 16px;
+  font-family: "Roboto";
+  font-weight: 700;
+  letter-spacing: 0%;
+  line-height: 100%;
+}
+
+@media (min-width: 1440px) {
+  .boton_formulario {
+    width: 376px;
+  }
+}
+.contenedor_boton_formulario {
+  width: 335px;
+  height: 45px;
+  margin: 60px auto;
+}
+
+@media (min-width: 1440px) {
+  .contenedor_boton_formulario {
+    width: 376px;
+    margin-left: 652px;
+  }
+}
+@media (min-width: 1440px) {
+  .contenedor_titulo_inputs_formulario {
+    width: 724px;
+    height: 323px;
+    margin-top: 116px;
+    margin-left: 304px;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1440px) {
+  .contenedor_titulo_formulario {
+    width: 271px;
+    height: 55.81px;
+  }
+}
